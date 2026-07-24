@@ -55,7 +55,7 @@ const Contact = () => {
                 <span className="text-2xl text-secondary mt-1">📞</span>
                 <div>
                   <h3 className="font-semibold text-primary">Phone</h3>
-                  <p className="text-gray-600">+91 98765 43210</p>
+                  <p className="text-gray-600">+919924063233</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
