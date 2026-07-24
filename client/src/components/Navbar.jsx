@@ -26,19 +26,12 @@ const Navbar = () => {
             {!loading && (
               user ? (
                 <>
-                  {user.role === 'admin' && (
-                    <>
-                      <Link to="/admin" className="bg-secondary text-primary px-4 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">Dashboard</Link>
-                    </>
-                  )}
                   <button onClick={logout} className="text-gray-300 hover:text-white border border-gray-500 px-3 py-1 rounded-md transition">Logout</button>
                 </>
               ) : (
                 <div className="flex items-center space-x-3">
                   <Link to="/signup" className="text-secondary hover:text-yellow-500 transition border border-secondary px-3 py-1 rounded-md">Sign Up</Link>
                   <Link to="/login" className="text-gray-300 hover:text-white transition">User Login</Link>
-                  <Link to="/admin/signup" className="text-gray-300 hover:text-white transition">Admin Signup</Link>
-                  <Link to="/admin/login" className="bg-secondary text-primary px-4 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">Admin Login</Link>
                 </div>
               )
             )}
@@ -63,19 +56,12 @@ const Navbar = () => {
             {!loading && (
               user ? (
                 <>
-                  {user.role === 'admin' && (
-                    <>
-                      <Link to="/admin" onClick={() => setIsOpen(false)} className="block bg-secondary text-primary px-3 py-2 rounded-md font-semibold">Dashboard</Link>
-                    </>
-                  )}
                   <button onClick={() => {logout(); setIsOpen(false)}} className="block w-full text-left text-gray-300 hover:text-white">Logout</button>
                 </>
               ) : (
                 <>
                   <Link to="/signup" onClick={() => setIsOpen(false)} className="block text-secondary hover:text-yellow-500">Sign Up</Link>
                   <Link to="/login" onClick={() => setIsOpen(false)} className="block text-gray-300 hover:text-white">User Login</Link>
-                  <Link to="/admin/signup" onClick={() => setIsOpen(false)} className="block text-gray-300 hover:text-white">Admin Signup</Link>
-                  <Link to="/admin/login" onClick={() => setIsOpen(false)} className="block bg-secondary text-primary px-3 py-2 rounded-md font-semibold">Admin Login</Link>
                 </>
               )
             )}
